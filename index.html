@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 meses</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            font-weight: 300;
+            background: #f8fafb;
+            color: #4a6270;
+            line-height: 1.9;
+            overflow-x: hidden;
+            font-size: 16px;
+            letter-spacing: 0.2px;
+            min-height: 100vh;
+        }
+
+        .page-wrapper {
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 30px 25px;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 50px;
+        }
+
+        header h1 {
+            font-family: 'Cormorant Garamond', 'Georgia', serif;
+            font-weight: 300;
+            font-size: clamp(2.5rem, 6vw, 3.8rem);
+            color: #8aacba;
+            letter-spacing: 7px;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        header .fecha {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            font-size: 0.9rem;
+            color: #9bafb9;
+            letter-spacing: 4px;
+        }
+
+        .linea {
+            width: 50px;
+            height: 1px;
+            background: #d0dfe6;
+            margin: 0 auto 50px;
+        }
+
+        .texto-bloque {
+            margin: 70px 0;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.9s ease;
+        }
+
+        .texto-bloque.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .texto-bloque p {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #5f7d8c;
+            font-size: 0.98rem;
+            line-height: 2;
+        }
+
+        .carta-wrapper {
+            margin: 90px 0;
+        }
+
+        .carta {
+            text-align: center;
+            padding: 60px 40px;
+            background: #ffffff;
+            border: 1px solid #e8eff2;
+            border-radius: 2px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+        }
+
+        .carta p {
+            font-family: 'Lora', 'Georgia', serif;
+            font-weight: 400;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+            color: #5f7d8c;
+            line-height: 2.2;
+            letter-spacing: 0.2px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px 50px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #9bafb9;
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+        }
+
+        footer::before {
+            content: '';
+            display: block;
+            width: 30px;
+            height: 1px;
+            background: #d0dfe6;
+            margin: 0 auto 20px;
+        }
+
+        @media (max-width: 700px) {
+            .texto-bloque {
+                margin: 50px 0;
+            }
+
+            header {
+                padding: 50px 20px 30px;
+            }
+
+            header h1 {
+                font-size: 2.4rem;
+                letter-spacing: 5px;
+            }
+
+            .carta {
+                padding: 40px 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        
+        <header>
+            <h1>Wilmer</h1>
+            <p class="fecha">Te quiero mucho</p>
+        </header>
+
+        <div class="linea"></div>
+
+        <div class="texto-bloque">
+            <p>
+                Hola amor, la verdad no se como expresar
+                todo lo que siento en mi vida, me gustaria que todo fuera lindo, bonito,
+                pero la realidad es que a veces hay situaciones donde pienso mucho las cosas,
+                donde me pregunto profundamente si vale completamente la pena seguir avanzando 
+                junto a ti, no porque me dejastes de gustar, solo que siento que mi salud mental está muy afectada, no trato de hacerte sentir mal, 
+                lo que trato de decir amor es que estoy muy aferrado 
+                a ti, de verás me gustas mucho amor y en verdad te amo, se que no todo a sido facil y eso en verdad me a afectado demasaido ultimamente.
+            </p>
+        </div>
+
+        <div class="texto-bloque">
+            <p>
+                Eres la persona más importante que tengo en mi vida, te lo juro por lo que 
+                más quieras amor, pero siento que mi vida depende de ti sabes, no deberia de ser asi 
+                porque me debo de tener al menos un poco de amor a mi mismo, pero soy muy
+                apegado, te lo mencione desde un principio amor, y me afecta mucho, esots 5 meses han sido
+                muy bonitos, pero a la vez muy catastroficos, no todo es color de rosas pero a veces siento que eso
+                nos gana en ves del amor.
+            </p>
+        </div>
+
+        <div class="texto-bloque">
+            <p>
+                Yo te amo mucho amor, creeme que si, soy lo más sincero posible en 
+                absolutamente todo, me duele mucho pensar que algún dia todo esto se vaya a acabar,
+                y tu me dices disfruta el presente pero tengo mucho miedo, si sintieras el miedo que 
+                tengo talvez me entenderias un poco de todo lo que siento, nunca he perdido el amor que te tengo,
+                pero si he dudado si al final todo esto está funcionando, eres mucho para mi en verdad, trato siempre 
+                de dar lo mejor de mi para que lo notes, para que me quieras, para que me ames, para que me demuestres 
+                lo mismo que yo te doy, mi atención, mi tiempo, mi vida personal, mis problemas, mis cargas, todo. Pero 
+                siemore termino llorando, siempre termino afectado, siempre me la paso mal por las cosas mas sencillas que me pasan.
+            </p>
+        </div>
+
+        <div class="carta-wrapper">
+            <div class="carta">
+                <p>
+                   A veces trato de que las cosas cambien entre nosotros, a veces intento dar mas para sentir 
+                   que las cosas estan bien, soy diferente a los demás, todo me afecta, todo me lastima, siempre me 
+                   dicen que soy un exagerado, un sesible que solo piensa en su salud mental, y trato de cambiar pero 
+                   simplemente no puedo, he llorado cada noche por lo nuestro, le pido a Dios que funcione en verdad, 
+                   que sea lo que tu realmente buscas, pero al final siempre sigo siendo el mismo, se que no soy el chico 
+                   del que te enamorastes el primer dia, ni siquiera conocias como funcionaba mi mente, fue un error no 
+                   abertelo contado ese dia que nos conocimos, talvez huvieras cambiado de opinión ese mismo dia.
+                </p>
+            </div>
+        </div>
+
+        <div class="texto-bloque">
+            <p>
+                A veces me haces sentir mal sin que te des cuenta, se que no es tu intención pero 
+                igual me duele, y se que yo tambien te he lastimado, nos hemos lastimado, nos hemos 
+                golpeado sentimentalmente, pero aqui seguimos intentanto, me frustra pensar que si en verdad 
+                soy lo que tu quieres, yo en verdad quiero que seas tu pero las cosas me ganan amor, mi mente me gana, 
+                los problemas me ganan, mi vida me gana, no se si estaba preparado para una relación por todo lo que hago y todo lo que soy realmente.
+                Me he estrellado muchas veces contra la pared, tratando de entederme yo mismo, mas sin embargo estoy cansado, 
+                me siento cansado sentimental y emocionalmente.
+            </p>
+        </div>
+
+        <div class="texto-bloque">
+            <p>
+                Yo te amo amor, pero siento que amar me duele mucho, que sentir todo esto me esta hundiendo, 
+                no se si las cosas cambiaran porque la verdad no lo se en realidad, pero tampoco se como hacer para 
+                que las cosas sean aunque sea un poco como antes, a veces siento que la relacion cuelga de un hilo, y no me gusta sentirlo en lo absoluto,
+                no he sido el mejor novio, pero en verdad te puedo asegurar que soy la persona que te daria todo solo por estar bien o intentar estar bien al lado tuyo.
+                Me duele mucho esto en verdad, pero ayudamne a seguir adelante con esto por favor, necesito que me ayudes, que sea por partes iguales amor, 
+                se que no estamos bien, de hecho la mayoria del tiempo estamos mal, pero en verdad ya no se que hacer.
+            </p>
+        </div>
+
+        <footer>
+            <p>gracias</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const bloques = document.querySelectorAll('.texto-bloque');
+        
+        function mostrarBloques() {
+            bloques.forEach(bloque => {
+                const rect = bloque.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                if (rect.top < windowHeight - 100) {
+                    bloque.classList.add('visible');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', mostrarBloques);
+        window.addEventListener('load', mostrarBloques);
+    </script>
+</body>
+</html>
